@@ -46,26 +46,20 @@ export function Offlane() {
             <p className="text-xs text-faint">Lucknow</p>
           </header>
           <main className="mx-auto w-full max-w-3xl px-4 pt-6 pb-28 md:px-8 md:pt-10 md:pb-16">
-            <div hidden={view !== "today"}>
-              <TodayView onRoles={() => setView("roles")} onTailor={openTailor} />
-            </div>
-            <div hidden={view !== "roles"}>
-              <RolesView onTailor={openTailor} />
-            </div>
-            <div hidden={view !== "pipeline"}>
-              <PipelineView />
-            </div>
-            <div hidden={view !== "tailor"}>
-              <TailorView seed={seed} />
-            </div>
-            <div hidden={view !== "you"}>
-              <YouView />
-            </div>
+            {view === "today" && <TodayView onRoles={() => setView("roles")} onTailor={openTailor} />}
+            {view === "roles" && <RolesView onTailor={openTailor} />}
+            {view === "pipeline" && <PipelineView />}
+            {view === "tailor" && <TailorView seed={seed} />}
+            {view === "you" && <YouView />}
           </main>
         </div>
       </div>
 
-      <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-bg md:hidden" aria-label="Sections">
+      <nav
+        className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-bg md:hidden"
+        aria-label="Sections"
+        style={{ paddingBottom: "env(safe-area-inset-bottom, 0px)" }}
+      >
         <div className="grid grid-cols-5">
           {NAV.map((item) => (
             <NavButton key={item.id} item={item} current={view} onSelect={setView} stacked />
@@ -103,8 +97,8 @@ function NavButton({
       aria-current={on ? "page" : undefined}
       onClick={() => onSelect(item.id)}
       className={cx(
-        "flex min-h-11 items-center gap-2 rounded-xl px-2 text-sm",
-        stacked ? "flex-col justify-center gap-1 px-1 py-2 text-xs" : "justify-start",
+        "flex min-h-12 w-full items-center gap-2 rounded-xl px-2 text-sm touch-manipulation",
+        stacked ? "flex-col justify-center gap-1 px-1 py-3 text-xs" : "justify-start",
         on ? "text-amber" : "text-faint",
       )}
     >
