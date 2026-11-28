@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Offlane",
+      "hasCanvas": false,
+      "bodyTextLen": 1301,
+      "bodyTextHash": "1250bb95f74313194db20ba39d32cd66376b20bd68115889d9b6c280fa252bea",
+      "bodyTextPrefix": "Offlane Today Roles Pipeline Tailor You Pipeline and edits stay ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/share-card-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Offlane",
+      "hasCanvas": false,
+      "bodyTextLen": 1268,
+      "bodyTextHash": "b124822174520360e3dae997378c0ad7c9c626703f409b82cd542f46b1795173",
+      "bodyTextPrefix": "Offlane Lucknow TODAY Three moves, then stop. Offlane ranks inte",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/share-card-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/share-card-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
